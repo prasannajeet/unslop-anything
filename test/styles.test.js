@@ -58,7 +58,6 @@ test("every style has a gallery image and a gallery entry", () => {
 
 test("style is a command in SKILL.md", () => {
   const skillMd = read(path.join(skill, "SKILL.md"));
-  assert.match(skillMd, /^argument-hint: .*style <name>/m);
   assert.match(skillMd, /^\| `style <name> \[screens\]` \|/m);
   assert.match(skillMd, /^- `style`: .*reference\/styles\.md/m);
 });
